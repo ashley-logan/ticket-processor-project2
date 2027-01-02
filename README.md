@@ -21,3 +21,10 @@ Output:
 - tickets sold per section (accounting for overflow)
 - revenue (including ticket sales and service fees)
 - percent of target revenue achieved
+
+Clone the repository and in the directory run
+
+```
+>> javac TicketsAL.java
+>> java TicketsAL < sampleIn.txt
+```

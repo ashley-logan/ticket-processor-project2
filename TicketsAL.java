@@ -107,6 +107,7 @@ public class TicketsAL {
     }
     scan.nextLine(); // clear input stream
     System.out.println();
+    System.out.println();
 
     // End user interaction session 2
     // -------------------------------

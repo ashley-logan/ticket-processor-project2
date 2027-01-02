@@ -1,4 +1,8 @@
-This program calculates useful summary statistics about ticket sales for a single venue based on user input.
+# Ticket Processor Project
+
+## Calculate summary statistics for ticketed shows
+
+**This program calculates useful summary statistics about ticket sales for a single venue based on user input.**
 
 Input required:
 
